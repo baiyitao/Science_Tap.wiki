@@ -1,0 +1,13 @@
+Welcome to the Science_Tap wiki! This is for webadmin
+
+in app
+
+  .state('form.mappingDeleted', {
+            url: '/formMappingDeleted',
+            params: {
+                data: null
+            },
+            templateUrl: 'view/form/formMappingDeleted.html',
+            controller: 'FormMappingDeletedCtrl'
+        })
+asas
